@@ -20,7 +20,7 @@ dotnet publish desktop/CalcBench.Desktop.csproj -c Release --self-contained fals
 .\desktop\bin\Release\net10.0-windows\publish\CalcBench.Desktop.exe
 ```
 
-Keep the published folder together. Set `CALCBENCH_PYTHON` to a full Python executable path if Python is outside your PATH.
+Keep the published files together when you move the app to another folder.
 
 ## Check your setup
 
