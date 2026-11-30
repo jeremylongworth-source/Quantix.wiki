@@ -11,6 +11,7 @@ Press **Alt** to see underlined access keys. Shortcuts for controls inside a tab
 | F1 | Open offline Help |
 | F6 | Focus the latest status message |
 | Alt+I | Import a request |
+| Alt+Q | Import a request from a copied file path |
 | Alt+M | Focus the calculation method |
 | Alt+C | Calculate |
 | Alt+S | Save the result |

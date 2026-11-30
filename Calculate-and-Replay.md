@@ -8,6 +8,9 @@ For a calculation entered in the form, choose the method, fill in the required i
 
 ## Import a Flux request
 
-In [Flux](https://github.com/jeremylongworth-source/Flux/wiki), export an accepted source record and copy the request path. Paste that path into **Import request**. The bundled Flux sample produces a 17-item operating reorder point.
+In Flux, export an accepted source record and choose **Copy exported request
+path**. In Quantix, choose **Import copied request**. The bundled Flux
+sample produces a **17-item** operating reorder point.
+[Flux handoff guide](https://github.com/jeremylongworth-source/Flux/wiki/Quantix-Handoff)
 
 [Back to the wiki home](Home)
