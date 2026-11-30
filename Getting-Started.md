@@ -9,4 +9,6 @@ dotnet publish desktop/CalcBench.Desktop.csproj -c Release --self-contained fals
 
 Keep the published folder together. Set `CALCBENCH_PYTHON` to a full Python executable path if Python is outside your PATH.
 
+In the desktop app, press **F1** and choose **Load example** to open the bundled sample files.
+
 Follow [calculate and replay](Calculate-and-Replay) to try the bundled example. The [source README](https://github.com/jeremylongworth-source/Quantix#readme) lists tests that run without research archives.
